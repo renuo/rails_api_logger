@@ -22,7 +22,7 @@ blocks:
           - cache restore
           - bundle config set path 'vendor/bundle'
           - bundle config set clean 'true'
-          - bundle install -j 4
+          - bundle install
           - cache store
       env_vars:
         - name: BUNDLE_GEMFILE
